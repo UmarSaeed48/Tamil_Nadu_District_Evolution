@@ -1,6 +1,6 @@
 # Tamil_Nadu_District_Evolution
 This repository contains an interactive dashboard for exploring Tamil Nadu’s districts from 1996 to 2026
-# Tamil Nadu District Atlas, 1996–2026
+# Tamil Nadu District Evolution, 1996–2026
 
 Created by **Mohd Umar**.
 
